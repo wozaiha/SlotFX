@@ -4,11 +4,11 @@
 
 [安装](#简体中文) · [作者指南](#作者指南) · [English](#english) · [Creator guide](#creator-guide) · **[下载制作工具 / Download Studio](https://raw.githubusercontent.com/ErgouHan2012/SlotFX/main/SlotFX-Studio-0.3.11.0.zip)**
 
-ErgouHan · SlotFX 0.3.11.0 · 国服卫月 / Dalamud CN API 15 · Windows x64
+[ErgouHan](https://github.com/ErgouHan2012/SlotFX) · SlotFX 0.3.11.1 (Lightless) · 国服卫月 / Dalamud CN API 15 · Windows x64
 
-> **Lightless 适配版**　双方均需使用此分支构建的 SlotFX。下方上游安装源和原版 ZIP 不含此改动。可同时启用多个同步插件，重叠的角色只计一次。
+> **Lightless 适配版**　双方请使用下方安装源。与原版共用插件 ID，切换时请先禁用原版安装源。可同时启用多个同步插件，重叠的角色只计一次。
 >
-> **Lightless support** requires this build on both clients. The upstream feed and original ZIPs below do not include this change. Players handled by multiple sync plugins are counted once.
+> **Lightless support** requires the feed below on both clients. Disable the original feed first because both builds share the same plugin ID. Players handled by multiple sync plugins are counted once.
 
 ## 简体中文
 
@@ -21,7 +21,7 @@ ErgouHan · SlotFX 0.3.11.0 · 国服卫月 / Dalamud CN API 15 · Windows x64
 1. 在卫月设置 → 插件 → 第三方插件 → 第三方插件仓库，粘贴下面的链接，点 **＋** 并保存。
 
    ```text
-   https://raw.githubusercontent.com/ErgouHan2012/SlotFX/main/PluginMaster.json
+   https://raw.githubusercontent.com/wozaiha/SlotFX/main/PluginMaster.json
    ```
 
 2. 在插件安装器搜索并安装 **SlotFX**。输入 `/slotfx`，勾选「启用 SlotFX」。
@@ -82,7 +82,7 @@ SlotFX plays animated models and effects when you equip an item or enter an idle
 1. In Dalamud CN settings, open **Plugins → Third-party repositories**. Add this URL with **+** and save.
 
    ```text
-   https://raw.githubusercontent.com/ErgouHan2012/SlotFX/main/PluginMaster.json
+   https://raw.githubusercontent.com/wozaiha/SlotFX/main/PluginMaster.json
    ```
 
 2. Install **SlotFX** in the plugin installer. Run `/slotfx` and turn on **Enable SlotFX**.
